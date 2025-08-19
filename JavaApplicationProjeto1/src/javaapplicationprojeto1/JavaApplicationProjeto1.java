@@ -2,13 +2,13 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
  */
-package projeto1;
+package javaapplicationprojeto1;
 
 /**
  *
- * @author info2530
+ * @author info2512
  */
-public class PROJETO1 {
+public class JavaApplicationProjeto1 {
 
     /**
      * @param args the command line arguments
